@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LinqWithModelClasses", "LinqWithModelClasses\LinqWithModelClasses.csproj", "{8FF0D207-A305-4B22-92DD-1F6AC7514547}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8FF0D207-A305-4B22-92DD-1F6AC7514547}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8FF0D207-A305-4B22-92DD-1F6AC7514547}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8FF0D207-A305-4B22-92DD-1F6AC7514547}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8FF0D207-A305-4B22-92DD-1F6AC7514547}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {30FF6E64-D64B-4268-8F3D-6F6DB452177E}
+	EndGlobalSection
+EndGlobal
